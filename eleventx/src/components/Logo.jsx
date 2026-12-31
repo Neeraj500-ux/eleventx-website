@@ -1,0 +1,1 @@
+export default function Logo({light}){return <span className={'font-display text-2xl font-extrabold italic '+(light?'text-white':'text-navy')}>ELEVENT<span className="text-orange text-3xl">X</span></span>}

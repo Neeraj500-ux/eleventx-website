@@ -1,0 +1,16 @@
+@import "tailwindcss";
+@theme{--color-navy:#17104f;--color-orange:#ffa812;--color-violet:#7a2cf0;--color-pink:#ff2e7e;--color-sky:#1f5bff;--color-cream:#fff6e6;--font-display:"Bricolage Grotesque",system-ui,sans-serif;--font-sans:"DM Sans",system-ui,sans-serif}
+body{font-family:var(--font-sans);color:var(--color-navy);background:#fff;overflow-x:clip}
+h1,h2,h3{font-family:var(--font-display);font-weight:800;line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(1.9rem,5vw,3.4rem)}
+section{position:relative;overflow:hidden;scroll-margin-top:3.5rem}
+.wrap{position:relative;max-width:72rem;margin:auto;padding:2.5rem 1.25rem}
+@media(min-width:768px){.wrap{padding:5rem 2rem}}
+.cut{clip-path:polygon(14px 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%,0 14px)}
+.grad{background:linear-gradient(90deg,var(--color-sky),var(--color-violet),var(--color-pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+.mark{background:linear-gradient(transparent 60%,#ffd166 60%);color:var(--color-navy)}
+.slash{position:absolute;pointer-events:none;clip-path:polygon(40% 0,100% 0,60% 100%,0 100%)}
+.bar{animation:eq 1.4s ease-in-out infinite alternate;transform-origin:bottom}
+@keyframes eq{to{transform:scaleY(.25)}}
+a:focus-visible,button:focus-visible{outline:3px solid var(--color-pink);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){.bar{animation:none}}

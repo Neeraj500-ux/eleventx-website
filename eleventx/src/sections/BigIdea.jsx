@@ -1,0 +1,7 @@
+import {motion} from 'framer-motion'
+import a from '../assets/images/team.jpg'
+import b from '../assets/images/mentoring.jpg'
+import {Join,Reveal} from '../components/ui'
+export default function BigIdea(){return <section className="bg-cream"><div className="wrap grid items-center gap-6 md:grid-cols-2"><div><h2>What if you didn’t have to figure out your career <span className="mark">alone?</span></h2><p className="my-3">Learn from experienced professionals. Ask questions you normally hesitate to ask. Gain clarity about your next career move and build confidence in the value you bring.</p><p className="font-bold">All within a community that understands what working in events actually feels like.</p><p className="mt-3 font-display text-2xl text-violet">That’s Elevent X.</p></div>
+<div className="relative pb-12 pr-6"><Reveal x={40}><img src={a} loading="lazy" alt="Event team planning together" className="cut w-full -rotate-2"/></Reveal><Reveal x={-40} delay={.2} className="absolute bottom-0 right-0 w-1/2"><img src={b} loading="lazy" alt="Professionals in a mentoring discussion" className="cut border-4 border-white rotate-3"/></Reveal>
+{[['Let’s Figure It Out Together','left-0 bottom-3 bg-pink'],['Learn From Experience','right-0 -top-3 bg-violet']].map(([t,c])=><motion.span key={t} animate={{y:[0,-7,0]}} transition={{repeat:Infinity,duration:4}} className={'cut absolute px-3 py-1.5 text-xs font-bold text-white '+c}>{t}</motion.span>)}</div></div></section>}
